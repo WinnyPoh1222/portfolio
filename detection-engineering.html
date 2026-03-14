@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection Engineering | Daniel Berin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #050505; color: #e0e0e0; font-family: 'Fira Code', monospace; }
+        .cyber-border { border: 1px solid #00ff41; box-shadow: 0 0 10px rgba(0, 255, 65, 0.1); }
+        .code-block { background: #0f0f0f; border: 1px solid #1a1a1a; position: relative; }
+        .code-header { background: #1a1a1a; border-bottom: 1px solid #333; padding: 4px 12px; font-size: 10px; color: #666; }
+    </style>
+</head>
+<body class="p-4 md:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-12">
+            <a href="index.html" class="text-[#00ff41] text-sm hover:underline mb-4 inline-block tracking-tighter"><- RETURN_TO_CORE</a>
+            <h1 class="text-4xl font-bold tracking-tighter glitch-text">DETECTION_ENGINEERING</h1>
+            <p class="text-gray-400 mt-2">Custom rules, decoders, and threat hunting logic.</p>
+        </header>
+
+        <div class="space-y-10">
+            <!-- SentinelOne STAR Rule Example -->
+            <section class="cyber-border p-6 rounded-lg bg-black">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold text-white">SentinelOne STAR: Suspicious LSASS Access</h3>
+                    <span class="px-2 py-1 bg-red-900/20 text-red-500 text-[10px] font-bold rounded border border-red-900/50 uppercase">Credential Theft</span>
+                </div>
+                <p class="text-sm text-gray-400 mb-6 leading-relaxed">
+                    A custom detection rule targeting suspicious process access to Local Security Authority Subsystem Service (LSASS) memory, often indicative of Mimikatz or similar credential dumping activities.
+                </p>
+                
+                <div class="code-block rounded overflow-hidden">
+                    <div class="code-header uppercase">S1_QUERY_LOGIC</div>
+                    <pre class="p-4 text-xs overflow-x-auto text-[#00ff41]">
+EventType = "ProcessAccess" 
+AND TargetProcessName = "lsass.exe" 
+AND (GrantedAccessMask = "0x1F1FFF" OR GrantedAccessMask = "0x1410")
+AND NOT (SrcProcessName IN ("MsMpEng.exe", "SentinelAgent.exe", "csrss.exe"))</pre>
+                </div>
+                <p class="text-[10px] text-gray-500 mt-4 italic">// Note: Excludes legitimate security agents and system processes to reduce false positives.</p>
+            </section>
+
+            <!-- Wazuh Decoder Example -->
+            <section class="cyber-border p-6 rounded-lg bg-black">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-bold text-white">Wazuh Decoder: Custom Application Logs</h3>
+                    <span class="px-2 py-1 bg-blue-900/20 text-blue-500 text-[10px] font-bold rounded border border-blue-900/50 uppercase">Log Triage</span>
+                </div>
+                <p class="text-sm text-gray-400 mb-6 leading-relaxed">
+                    XML-based decoder designed to extract IP addresses and UserIDs from non-standard application logs in a multi-tenant MSSP environment.
+                </p>
+                
+                <div class="code-block rounded overflow-hidden">
+                    <div class="code-header uppercase">WAZUH_DECODER_XML</div>
+                    <pre class="p-4 text-xs overflow-x-auto text-blue-400">
+&lt;decoder name="custom-app"&gt;
+  &lt;prematch&gt;^AppEvent:&lt;/prematch&gt;
+&lt;/decoder&gt;
+
+&lt;decoder name="custom-app-fields"&gt;
+  &lt;parent&gt;custom-app&lt;/parent&gt;
+  &lt;regex&gt;from (\d+.\d+.\d+.\d+) user (\w+)&lt;/regex&gt;
+  &lt;order&gt;srcip, user&lt;/order&gt;
+&lt;/decoder&gt;</pre>
+                </div>
+            </section>
+        </div>
+
+        <footer class="mt-20 py-6 border-t border-gray-900 text-[10px] text-gray-600 tracking-widest uppercase">
+            Daniel Berin // Continuous Monitoring // Israel
+        </footer>
+    </div>
+</body>
+</html>
