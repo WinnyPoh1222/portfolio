@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Berin | Cyber Security Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #050505;
+            color: #e0e0e0;
+            font-family: 'Fira Code', monospace;
+        }
+        .cyber-border {
+            border: 1px solid #00ff41;
+            box-shadow: 0 0 10px rgba(0, 255, 65, 0.2);
+        }
+        .glitch-text:hover {
+            text-shadow: 2px 0 #ff00c1, -2px 0 #00fff9;
+        }
+        .stat-card {
+            background: rgba(15, 15, 15, 0.8);
+            border-left: 4px solid #00ff41;
+        }
+        .terminal-header {
+            background: #1a1a1a;
+            border-bottom: 1px solid #333;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+    <div class="max-w-4xl mx-auto cyber-border bg-black overflow-hidden rounded-lg">
+        <!-- Terminal Header -->
+        <div class="terminal-header p-2 flex items-center gap-2">
+            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+            <span class="text-xs text-gray-500 ml-2">daniel_berin_portfolio_v1.sh</span>
+        </div>
+
+        <div class="p-6 md:p-12">
+            <!-- Hero Section -->
+            <header class="mb-12">
+                <p class="text-[#00ff41] mb-2">$ whoami</p>
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 glitch-text">DANIEL BERIN</h1>
+                <p class="text-xl text-gray-400">Cyber Security Analyst & Technical Owner (EDR)</p>
+                <div class="flex gap-4 mt-6">
+                    <a href="https://linkedin.com/in/daniel-berin" class="text-[#00ff41] hover:underline">[LinkedIn]</a>
+                    <a href="https://github.com/dberin2" class="text-[#00ff41] hover:underline">[GitHub]</a>
+                    <a href="mailto:dberin2@gmail.com" class="text-[#00ff41] hover:underline">[Email]</a>
+                </div>
+            </header>
+
+            <!-- Experience -->
+            <section class="mb-12">
+                <p class="text-[#00ff41] mb-4">$ cat experience.log</p>
+                <div class="space-y-6">
+                    <div class="stat-card p-4">
+                        <h3 class="font-bold text-lg text-white">SOC Analyst & SentinelOne Technical Owner</h3>
+                        <p class="text-sm text-gray-500">Y-tech (Agas Group) | 2024 - Present</p>
+                        <ul class="mt-2 text-sm text-gray-400 list-disc list-inside">
+                            <li>Primary SentinelOne administrator & policy manager.</li>
+                            <li>Wazuh SIEM lead deep-dive investigations.</li>
+                            <li>Authored 12 Runbooks for multi-tenant MSSP.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Skills -->
+            <section class="mb-12">
+                <p class="text-[#00ff41] mb-4">$ ls skills/capabilities</p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="border border-gray-800 p-3 rounded">
+                        <p class="text-xs text-gray-500 mb-1">EDR/SIEM</p>
+                        <p class="text-sm">SentinelOne, Wazuh</p>
+                    </div>
+                    <div class="border border-gray-800 p-3 rounded">
+                        <p class="text-xs text-gray-500 mb-1">Networking</p>
+                        <p class="text-sm">CCNA, BGP, OSPF</p>
+                    </div>
+                    <div class="border border-gray-800 p-3 rounded">
+                        <p class="text-xs text-gray-500 mb-1">Dev/Ops</p>
+                        <p class="text-sm">Python (ML), Bash, AWS</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section>
+                <p class="text-[#00ff41] mb-4">$ run projects --all</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-[#0f0f0f] p-5 rounded border border-gray-800 hover:border-[#00ff41] transition-colors">
+                        <h4 class="font-bold mb-2">ML-Based Malware Detection</h4>
+                        <p class="text-xs text-gray-400">Developed a machine learning model for static/dynamic analysis using VirusTotal API.</p>
+                    </div>
+                    <div class="bg-[#0f0f0f] p-5 rounded border border-gray-800 hover:border-[#00ff41] transition-colors">
+                        <h4 class="font-bold mb-2">Cloud-Native SOC</h4>
+                        <p class="text-xs text-gray-400">Architected a full-scale SOC on AWS using ELK Stack, TheHive, and Cortex.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="mt-20 text-center text-xs text-gray-600">
+                <p>System Status: Secure | Built by WebDev Agent 💻</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
