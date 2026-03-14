@@ -70,7 +70,7 @@
                 <div class="w-3 h-3 rounded-full bg-red-500"></div>
                 <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
                 <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                <span class="text-xs text-gray-500 ml-2">daniel_berin_main.v2.sh</span>
+                <span class="text-xs text-gray-500 ml-2">daniel_berin_v3.sh</span>
             </div>
             <nav class="hidden md:flex gap-6 text-xs font-bold text-gray-500">
                 <a href="#about" class="nav-link hover:text-[#00ff41]">/ABOUT</a>
@@ -89,7 +89,7 @@
                 <h1 class="text-5xl md:text-7xl font-bold mb-6 glitch-text tracking-tighter">DANIEL BERIN</h1>
                 <p class="text-lg md:text-xl text-gray-400 max-w-2xl leading-relaxed">
                     B.Sc. Computer Science graduate and Security Analyst specializing in <span class="text-white">multi-tenant MSSP environments</span>. 
-                    Designated <span class="text-[#00ff41]">Technical Owner of SentinelOne EDR</span> and expert in Wazuh SIEM log analysis.
+                    Designated <span class="text-[#00ff41]">Technical Owner of SentinelOne EDR</span> and specialist in Wazuh SIEM log analysis.
                 </p>
                 <div class="flex flex-wrap gap-6 mt-10 font-bold text-sm">
                     <a href="https://linkedin.com/in/daniel-berin2" class="text-[#00ff41] hover:underline flex items-center gap-2">
@@ -104,61 +104,81 @@
                 </div>
             </header>
 
-            <!-- Stats/Highlights Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
-                <div class="stat-card p-6">
-                    <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Focus</p>
-                    <p class="text-xl font-bold">EDR & SIEM</p>
-                    <p class="text-xs text-gray-500 mt-2">S1 Technical Owner // Wazuh Specialist</p>
+            <!-- Key Skills Grid -->
+            <section class="mb-20">
+                <p class="text-[#00ff41] mb-6">$ ls skills/</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="stat-card p-6">
+                        <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Security Ops</p>
+                        <p class="text-lg font-bold">EDR & SIEM</p>
+                        <p class="text-xs text-gray-400 mt-2">SentinelOne (Tech Owner), Wazuh (MSSP), MITRE ATT&CK, Malware Analysis (Flare-VM)</p>
+                    </div>
+                    <div class="stat-card p-6" style="border-left-color: #00d4ff;">
+                        <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Networking</p>
+                        <p class="text-lg font-bold">CCNA Core</p>
+                        <p class="text-xs text-gray-400 mt-2">TCP/IP, BGP, OSPF, VPN, DHCP, DNS, SNMP, Firewall Management</p>
+                    </div>
+                    <div class="stat-card p-6" style="border-left-color: #ff00c1;">
+                        <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Dev / Automation</p>
+                        <p class="text-lg font-bold">Security Eng</p>
+                        <p class="text-xs text-gray-400 mt-2">Python (ML), OpenClaw Agentic Workflows, Bash, ELK Stack, Splunk</p>
+                    </div>
                 </div>
-                <div class="stat-card p-6" style="border-left-color: #00d4ff;">
-                    <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Foundation</p>
-                    <p class="text-xl font-bold">B.Sc. CS</p>
-                    <p class="text-xs text-gray-500 mt-2">Afeka College of Engineering</p>
-                </div>
-                <div class="stat-card p-6" style="border-left-color: #ff00c1;">
-                    <p class="text-[10px] text-gray-500 mb-1 uppercase tracking-widest">Expertise</p>
-                    <p class="text-xl font-bold">ML & Malware</p>
-                    <p class="text-xs text-gray-500 mt-2">Static/Dynamic Analysis // Python</p>
-                </div>
-            </div>
+            </section>
 
             <!-- Experience -->
             <section class="mb-20" id="experience">
                 <div class="flex items-center gap-4 mb-10">
-                    <h2 class="text-2xl font-bold tracking-tight">PROFESSIONAL_LOG</h2>
+                    <h2 class="text-2xl font-bold tracking-tight">EXPERIENCE_HISTORY</h2>
                     <div class="h-[1px] flex-grow bg-gray-800"></div>
                 </div>
                 
                 <div class="space-y-12">
+                    <!-- Current Role -->
                     <div class="relative pl-8 border-l border-gray-800">
                         <div class="absolute w-3 h-3 bg-[#00ff41] -left-[6.5px] top-1"></div>
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
                                 <h3 class="text-xl font-bold text-white">SOC Analyst & SentinelOne Technical Owner</h3>
-                                <p class="text-[#00ff41] font-bold text-sm">Y-tech (Agas Group)</p>
+                                <p class="text-[#00ff41] font-bold text-sm">Y-tech (Agas Group) | Rosh Haayin</p>
                             </div>
-                            <p class="text-xs text-gray-500 mt-1 md:mt-0 uppercase">2024 — PRESENT</p>
+                            <p class="text-xs text-gray-500 mt-1 md:mt-0 uppercase font-bold">2024 — PRESENT</p>
                         </div>
-                        <ul class="space-y-3 text-sm text-gray-400 max-w-3xl">
-                            <li><span class="text-gray-200">EDR Ownership:</span> Managed baseline policies for diverse clients, authored deployment guides, and led team training on S1 telemetry.</li>
-                            <li><span class="text-gray-200">SIEM Analysis:</span> Lead deep-dive investigations using Wazuh to reduce MTTD and identify anomalous forensic patterns.</li>
-                            <li><span class="text-gray-200">Incident Response:</span> Managed mitigation of botnet activity, Duo bypasses, and unauthorized privilege escalation.</li>
+                        <ul class="space-y-3 text-sm text-gray-400 max-w-4xl">
+                            <li><span class="text-gray-200">• EDR Technical Ownership:</span> Primary S1 administrator; managed baseline policies, authored deployment guides, and led team training on endpoint telemetry.</li>
+                            <li><span class="text-gray-200">• SIEM Analysis & Forensic Triage:</span> Lead deep-dive log investigations in a multi-tenant MSSP environment using Wazuh to reduce MTTD.</li>
+                            <li><span class="text-gray-200">• Incident Response:</span> Managed real-time mitigation of anomalous traffic, botnets, Duo bypasses, and unauthorized privilege escalation.</li>
+                            <li><span class="text-gray-200">• Operational Excellence:</span> Authored 12 Runbooks and improved 10 SOPs, ensuring 99% SLA compliance.</li>
                         </ul>
                     </div>
 
-                    <div class="relative pl-8 border-l border-gray-800 opacity-60 hover:opacity-100 transition-opacity">
+                    <!-- Teva Role -->
+                    <div class="relative pl-8 border-l border-gray-800">
                         <div class="absolute w-3 h-3 bg-gray-600 -left-[6.5px] top-1"></div>
                         <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                             <div>
                                 <h3 class="text-xl font-bold text-white">NOC Engineer</h3>
-                                <p class="text-gray-400 font-bold text-sm">Teva Pharmaceuticals</p>
+                                <p class="text-gray-400 font-bold text-sm">Teva Pharmaceuticals | Petah Tikva</p>
                             </div>
-                            <p class="text-xs text-gray-500 mt-1 md:mt-0 uppercase">2022 — 2024</p>
+                            <p class="text-xs text-gray-500 mt-1 md:mt-0 uppercase font-bold">2022 — 2024</p>
                         </div>
-                        <p class="text-sm text-gray-400 max-w-3xl">
-                            Monitored global critical infrastructure including Database clusters and mission-critical Windows/Linux servers via SCOM and SolarWinds.
-                        </p>
+                        <ul class="space-y-2 text-sm text-gray-400 max-w-4xl">
+                            <li>• Monitored global critical infrastructure including Database clusters and mission-critical Windows/Linux servers via SCOM and SolarWinds.</li>
+                            <li>• Managed environment health for temperature-sensitive hardware and mission-critical applications.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Pelephone Role -->
+                    <div class="relative pl-8 border-l border-gray-800">
+                        <div class="absolute w-3 h-3 bg-gray-700 -left-[6.5px] top-1"></div>
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">VIP Technical Support Specialist</h3>
+                                <p class="text-gray-500 font-bold text-sm">Pelephone | Israel</p>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-1 md:mt-0 uppercase font-bold">2018 — 2020</p>
+                        </div>
+                        <p class="text-sm text-gray-400">Diagnosed complex software and network issues for high-priority clients under strict SLA-driven environments.</p>
                     </div>
                 </div>
             </section>
@@ -166,53 +186,67 @@
             <!-- Projects -->
             <section class="mb-20" id="projects">
                 <div class="flex items-center gap-4 mb-10">
-                    <h2 class="text-2xl font-bold tracking-tight">SECURITY_PROJECTS</h2>
+                    <h2 class="text-2xl font-bold tracking-tight">ACTIVE_PROJECTS</h2>
                     <div class="h-[1px] flex-grow bg-gray-800"></div>
                 </div>
                 
                 <div class="grid md:grid-cols-2 gap-8">
                     <div class="group">
-                        <div class="p-8 bg-[#0a0a0a] border border-gray-800 group-hover:border-[#00ff41] transition-all duration-500 rounded-lg">
+                        <div class="p-8 bg-[#0a0a0a] border border-gray-800 group-hover:border-[#00ff41] transition-all duration-500 rounded-lg h-full">
                             <p class="text-[10px] text-[#00ff41] mb-2 font-bold tracking-widest">PYTHON // ML // API</p>
                             <h4 class="text-xl font-bold mb-4">ML-Based Malware Detection</h4>
                             <p class="text-sm text-gray-400 leading-relaxed mb-6">
-                                B.Sc. Final Project. Developed a Machine Learning model integrating VirusTotal API for real-time behavioral feature enrichment and detection optimization.
+                                B.Sc. Final Project. Developed a Machine Learning model integrating VirusTotal API for real-time behavioral feature enrichment from static and dynamic analysis.
                             </p>
                             <div class="flex gap-2">
-                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">SCIKIT-LEARN</span>
-                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">VIRUSTOTAL_API</span>
+                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">MALWARE_ANALYSIS</span>
+                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">PYTHON_ML</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="group">
-                        <div class="p-8 bg-[#0a0a0a] border border-gray-800 group-hover:border-[#00d4ff] transition-all duration-500 rounded-lg">
-                            <p class="text-[10px] text-[#00d4ff] mb-2 font-bold tracking-widest">AWS // ELK // SIEM</p>
-                            <h4 class="text-xl font-bold mb-4">Cloud-Native SOC</h4>
+                        <div class="p-8 bg-[#0a0a0a] border border-gray-800 group-hover:border-[#ff00c1] transition-all duration-500 rounded-lg h-full">
+                            <p class="text-[10px] text-[#ff00c1] mb-2 font-bold tracking-widest">AGENTIC // AUTOMATION</p>
+                            <h4 class="text-xl font-bold mb-4">OpenClaw Agentic Workflows</h4>
                             <p class="text-sm text-gray-400 leading-relaxed mb-6">
-                                Architected a full-scale SOC stack on AWS using ElasticSearch, Cortex, TheHive, and MISP for automated threat intelligence and incident management.
+                                Developing Python tools for Event Log triage and automating security operations using the OpenClaw framework for agentic AI assistance.
                             </p>
                             <div class="flex gap-2">
-                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">TERRAFORM</span>
-                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">WAZUH</span>
+                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">LLM_ORCHESTRATION</span>
+                                <span class="px-2 py-1 text-[10px] bg-gray-900 border border-gray-800 rounded">PYTHON</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Final Footer -->
-            <footer class="mt-32 pt-10 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="text-left">
-                    <p class="text-xs font-bold text-white mb-1">DANIEL BERIN</p>
-                    <p class="text-[10px] text-gray-600 tracking-widest uppercase">Cyber Security Analyst</p>
+            <!-- Education -->
+            <section class="mb-20" id="education">
+                <div class="flex items-center gap-4 mb-10">
+                    <h2 class="text-2xl font-bold tracking-tight">EDUCATION_&_CERTS</h2>
+                    <div class="h-[1px] flex-grow bg-gray-800"></div>
                 </div>
-                <div class="text-center md:text-right">
-                    <p class="text-[10px] text-gray-600 mb-2 uppercase tracking-tighter">Status: Open for opportunities // Israel</p>
-                    <div class="flex justify-center md:justify-end gap-4">
-                        <div class="w-2 h-2 rounded-full bg-[#00ff41] animate-pulse"></div>
-                        <span class="text-[10px] text-[#00ff41] font-bold tracking-widest uppercase">System_Active</span>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="stat-card p-6">
+                        <h4 class="font-bold text-white">B.Sc. Computer Science</h4>
+                        <p class="text-sm text-gray-500">Afeka College of Engineering | 2024</p>
                     </div>
+                    <div class="stat-card p-6" style="border-left-color: #00d4ff;">
+                        <h4 class="font-bold text-white">Certifications</h4>
+                        <p class="text-xs text-gray-400 mt-1">CCNA, Google Cybersecurity Prof, SOC Level 1 (TryHackMe)</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="mt-32 pt-10 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-gray-600 tracking-widest uppercase">
+                <p>Daniel Berin // Built with WebDev Agent 💻</p>
+                <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-2">
+                        <div class="w-2 h-2 rounded-full bg-[#00ff41] animate-pulse"></div>
+                        <span class="text-[#00ff41]">System_V3_Active</span>
+                    </div>
+                    <span>UTC: 2026-03-14</span>
                 </div>
             </footer>
         </div>
